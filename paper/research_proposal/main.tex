@@ -14,6 +14,7 @@
 \usepackage{microtype}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
+\usepackage[nottoc]{tocbibind}
 \usepackage[document]{ragged2e}
 \usepackage{amsmath, amssymb, amsfonts}
 
@@ -51,6 +52,8 @@
 \input{sections/related_work.tex}
 \input{sections/methodology.tex}
 \input{sections/conclusion.tex}
-\input{sections/references.tex}
+
+\bibliographystyle{unsrt}
+\bibliography{reference/reference}
 
 \end{document}
