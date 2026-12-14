@@ -14,11 +14,12 @@
 \usepackage{microtype}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[nottoc]{tocbibind}
 \usepackage[document]{ragged2e}
 \usepackage{amsmath, amssymb, amsfonts}
+\usepackage{biblatex}
 
 \setstretch{1.5}
+\addbibresource{sample.bib}
 \geometry{paper=letterpaper, layout=letterpaper, margin=1in}
 
 \begin{comment}
@@ -53,7 +54,8 @@
 \input{sections/methodology.tex}
 \input{sections/conclusion.tex}
 
-\bibliographystyle{unsrt}
-\bibliography{reference/reference}
+\section*{References}
+
+\printbibliography
 
 \end{document}
