@@ -14,10 +14,13 @@
 \usepackage{microtype}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
+\usepackage[document]{ragged2e}
 \usepackage{amsmath, amssymb, amsfonts}
+\usepackage[backend=biber, style=authoryear, sorting=ynt]{biblatex}
 
 \setstretch{1.5}
-\geometry{paper=letterpaper, layout=letterpaper}
+\addbibresource{reference/reference.bib}
+\geometry{paper=letterpaper, layout=letterpaper, margin=1in}
 
 \begin{comment}
 
@@ -50,6 +53,8 @@
 \input{sections/related_work.tex}
 \input{sections/methodology.tex}
 \input{sections/conclusion.tex}
-\input{sections/references.tex}
+\input{sections/acknowledgement.tex}
+
+\printbibliography
 
 \end{document}
