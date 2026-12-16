@@ -2,4 +2,5 @@
 .venv/
 
 # Resources of Finite Element Analysis
-Resource/Finite_Element_Analysis/Book/Book_1.pdf
+resources/finite_element_analysis/PrePoMax/
+resources/finite_element_analysis/book/book_01.pdf
