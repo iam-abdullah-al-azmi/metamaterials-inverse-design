@@ -1,22 +1,26 @@
 \section*{Methodology}
 
-In this study, we initially chose a base structure or unit cell of an metamaterial named a honeycomb structure. The reason for choosing the honeycomb structure was inspired by nature and by the beautiful engineering of bees to make their hives.
+\begin{multicols}{2}
 
-\begin{figure}[ht]
-	\centering
-	\includegraphics[width=\textwidth]{images/bee_hive.png}
-	\caption{Bee hives. Image adapted from www.unsplash.com}
-	% \caption{Bee hives. Image adapted from \hyperlink{www.unsplash.com}{https://unsplash.com/photos/honeycomb-with-golden-liquid-honey-3Cpws7ibtfo?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink}}
-\end{figure}
+	In this study, we initially chose a base structure or unit cell of an metamaterial named a honeycomb structure. The reason for choosing the honeycomb structure was inspired by nature and by the beautiful engineering of bees to make their hives.
 
-Then, we selected the proper dimensions of the structures. Initially, we chose the length of one of the six arms of the structure to be 4.44 mm. The reason for that choice was \autocite{shahmoradDesignSimulation3Dprinting2026} et al., in their study, used different unit cells of different structures, including a honeycomb structure as well, to observe their energy absorption capability in different geometric configurations. They used impact loading mechanical tests and fabricated the structure using the fused deposition modeling (FDM) method with polylactic acid (PLA) filament. Since we can not just randomly choose a dimension, that's why we started with this dimension.
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=\textwidth]{images/bee_hive.png}
+		\caption{Bee hives. Image adapted from www.unsplash.com}
+		% \caption{Bee hives. Image adapted from \hyperlink{www.unsplash.com}{https://unsplash.com/photos/honeycomb-with-golden-liquid-honey-3Cpws7ibtfo?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink}}
+	\end{figure}
 
-% Have to add an image, annotating one of the six arms of a hexagon to 4.44 mm
+	Then, we selected the proper dimensions of the structures. Initially, we chose the length of one of the six arms of the structure to be 4.44 mm. The reason for that choice was \autocite{shahmoradDesignSimulation3Dprinting2026} et al., in their study, used different unit cells of different structures, including a honeycomb structure as well, to observe their energy absorption capability in different geometric configurations. They used impact loading mechanical tests and fabricated the structure using the fused deposition modeling (FDM) method with polylactic acid (PLA) filament. Since we can not just randomly choose a dimension, that's why we started with this dimension.
 
-Moreover, the wall thickness was chosen to be 0.6 mm and the out-of-plane depth was chosen to be 1.2 mm. The reason for choosing the dimensions was the same, as stated in the previous paragraph. Also, \autocite{shahmoradDesignSimulation3Dprinting2026} et all. found through a convergence study that a thickness of 0.6 mm provides sufficiently accurate results and reasonable computational time in finite element analysis (FEA). They also found that an out-of-plane depth of 1.2 mm prevents global buckling during one of the mechanical tests, named compression testing, and also helps decrease model size and computational time.
+	% Have to add an image, annotating one of the six arms of a hexagon to 4.44 mm
 
-% Have to add an image, annotating the thickness and out-of-plane depth 0.6 mm and 1.2 mm, respectively, of an unit cell or a base structure.
+	Moreover, the wall thickness was chosen to be 0.6 mm and the out-of-plane depth was chosen to be 1.2 mm. The reason for choosing the dimensions was the same, as stated in the previous paragraph. Also, \autocite{shahmoradDesignSimulation3Dprinting2026} et all. found through a convergence study that a thickness of 0.6 mm provides sufficiently accurate results and reasonable computational time in finite element analysis (FEA). They also found that an out-of-plane depth of 1.2 mm prevents global buckling during one of the mechanical tests, named compression testing, and also helps decrease model size and computational time.
 
-After the dimension selection, we then developed the base structure or unit cell. In the unit cell,
+	% Have to add an image, annotating the thickness and out-of-plane depth 0.6 mm and 1.2 mm, respectively, of an unit cell or a base structure.
 
-Then, we developed the 3D model by replicating the unit cell. Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
+	After the dimension selection, we then developed the base structure or unit cell. In the unit cell,
+
+	Then, we developed the 3D model by replicating the unit cell. Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
+
+\end{multicols}
