@@ -6,7 +6,7 @@
 \usepackage{authblk}
 \usepackage{comment}
 \usepackage{parskip}
-\usepackage{multirow}
+\usepackage{multicol}
 \usepackage{tabularx}
 \usepackage{geometry}
 \usepackage{setspace}
@@ -20,37 +20,17 @@
 \usepackage[backend=biber, style=authoryear, sorting=ynt]{biblatex}
 
 \setstretch{1.5}
-% Use for table
+\setlength{\columnsep}{1cm}
 \setlength{\arrayrulewidth}{0.5mm}
 \addbibresource{reference/reference.bib}
 \geometry{paper=letterpaper, layout=letterpaper, margin=1in}
-
-\begin{comment}
-
-    Package Description
-
-    float       ->      Improves control over the placement of figures and tables.
-    xcolor      ->      Adds support for colored text, backgrounds, and page elements.
-    authblk     ->      Provides support for author blocks and affiliations.
-    fontenc     ->      Selects font encodings for better character output and hyphenation.
-    amsmath     ->      Provides enhanced environments and commands for mathematical typesetting.
-    comment     ->      Allows block of text to be excluded from the document.
-    parskip     ->      Adjusts paragraph spacing and indentation.
-    amssymb     ->      Provides additional mathematical symbols.
-    geometry    ->      Sets the paper size and layout, including margins.
-    inputenc    ->      Specifies the input text encoding, such as UTF-8.
-    graphicx    ->      Enables including and scaling images.
-    setspace    ->      Controls line spacing, such as single or double spacing.
-    amsfonts    ->      Provides additional mathematical fonts, including \mathbb.
-    microtype   ->      Improves typography through subtle spacing and character adjustments.
-
-\end{comment}
 
 \begin{document}
 
 \input{sections/authors_and_title.tex}
 
 \justifying
+
 \input{sections/abstract.tex}
 \input{sections/introduction.tex}
 \input{sections/related_work.tex}
@@ -58,6 +38,7 @@
 \input{sections/budget.tex}
 \input{sections/timeline.tex}
 \input{sections/conclusion.tex}
+
 \printbibliography
 
 \end{document}
