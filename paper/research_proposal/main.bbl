@@ -81,6 +81,68 @@
       \verb C:\Users\abdul\Zotero\storage\ZE8MS4ST\Bodaghi et al. - 2017 - Large deformations of soft metamaterials fabricated by 3D printing.pdf
       \endverb
     \endentry
+    \entry{habibCellGeometryEffect2018}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=b82f9b9629edfdf9be33fce3160cd254}{%
+           family={Habib},
+           familyi={H\bibinitperiod},
+           given={F.\bibnamedelimi N.},
+           giveni={F\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=acfd9d8c1e79017e8a9e28182a7cfa48}{%
+           family={Iovenitti},
+           familyi={I\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0719951e6ba497fddccc2c2c1f2822d7}{%
+           family={Masood},
+           familyi={M\bibinitperiod},
+           given={S.\bibnamedelimi H.},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a594b4d4e96dea0f071fc0cc570bbba1}{%
+           family={Nikzad},
+           familyi={N\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{73af9df25a369a94291aeee746cb0b63}
+      \strng{fullhash}{e0c7f8cf8aba88e0df6b4f622ac1c35d}
+      \strng{fullhashraw}{e0c7f8cf8aba88e0df6b4f622ac1c35d}
+      \strng{bibnamehash}{73af9df25a369a94291aeee746cb0b63}
+      \strng{authorbibnamehash}{73af9df25a369a94291aeee746cb0b63}
+      \strng{authornamehash}{73af9df25a369a94291aeee746cb0b63}
+      \strng{authorfullhash}{e0c7f8cf8aba88e0df6b4f622ac1c35d}
+      \strng{authorfullhashraw}{e0c7f8cf8aba88e0df6b4f622ac1c35d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0268-3768, 1433-3015}
+      \field{journaltitle}{The International Journal of Advanced Manufacturing Technology}
+      \field{langid}{english}
+      \field{month}{2}
+      \field{number}{5-8}
+      \field{title}{Cell Geometry Effect on In-Plane Energy Absorption of Periodic Honeycomb Structures}
+      \field{urlday}{12}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{volume}{94}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \field{pages}{2369\bibrangedash 2380}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/s00170-017-1037-z
+      \endverb
+      \verb{file}
+      \verb C:\Users\abdul\Zotero\storage\WVZHNK7M\Habib et al. - 2018 - Cell geometry effect on in-plane energy absorption of periodic honeycomb structures.pdf
+      \endverb
+    \endentry
     \entry{choudhryEnergyAbsorptionCharacteristics2023a}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=8670c92a16ef7a0327c7a7ae8bb6509e}{%
@@ -156,63 +218,6 @@
       \field{urldateera}{ce}
       \verb{file}
       \verb C:\Users\abdul\Zotero\storage\WFCW2F3U\www.solidworks.com.html
-      \endverb
-    \endentry
-    \entry{shahmoradDesignSimulation3Dprinting2026}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=4ab322b202e10027320a4d82fc280247}{%
-           family={Shahmorad},
-           familyi={S\bibinitperiod},
-           given={Amir},
-           giveni={A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=d591cfb89c7529039f7c3b77a836c524}{%
-           family={Hashemi},
-           familyi={H\bibinitperiod},
-           given={Ramin},
-           giveni={R\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=84e6cd8968c662d1d756390db8b8219f}{%
-           family={Rajabi},
-           familyi={R\bibinitperiod},
-           given={Majid},
-           giveni={M\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{fullhash}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{fullhashraw}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{bibnamehash}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{authorbibnamehash}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{authornamehash}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{authorfullhash}{520458c3ded8696bf544af2eed4be9b0}
-      \strng{authorfullhashraw}{520458c3ded8696bf544af2eed4be9b0}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{In this study, a new class of three-dimensional (3D) printed metamaterials with auxetic behavior was designed, fabricated, and experimentally analyzed under impact loading conditions. The metamaterials were created by combining multiple unit cells---honeycomb, tetra-chiral, and cubic---in different configurations to enhance their energy absorption capability. All samples were fabricated using the Fused Deposition Modeling (FDM) method with polylactic acid (PLA) material. Impact tests were conducted at three drop heights of 1, 3, and 5 cm to evaluate parameters such as maximum acceleration, absorbed energy, and specific energy absorption. The honeycomb--tetra-chiral--cubic configuration showed the best performance, achieving a specific energy absorption of 5.13 J/g, which was approximately 18\% higher than the other designs. The maximum acceleration increased nonlinearly with drop height, indicating a strong dependence on impact energy. A sensitivity analysis performed using Design Expert software demonstrated that impact height was the most influential parameter, followed by Poisson's ratio and unit-cell type. These findings confirm that combining auxetic geometries in hybrid lattice structures significantly improves energy absorption efficiency, making them promising candidates for use in protective equipment and lightweight structural applications.}
-      \field{issn}{2045-2322}
-      \field{journaltitle}{Scientific Reports}
-      \field{langid}{english}
-      \field{month}{1}
-      \field{number}{1}
-      \field{title}{Design, Simulation, and {{3D}}-Printing of New Auxetic Metamaterials Considering Sensitivity Analysis under Impact Loadings}
-      \field{urlday}{1}
-      \field{urlmonth}{12}
-      \field{urlyear}{2026}
-      \field{volume}{16}
-      \field{year}{2026}
-      \field{urldateera}{ce}
-      \field{pages}{6644}
-      \range{pages}{1}
-      \verb{doi}
-      \verb 10.1038/s41598-026-36003-5
-      \endverb
-      \verb{file}
-      \verb C:\Users\abdul\Zotero\storage\LHMVMJ45\Shahmorad et al. - 2026 - Design, simulation, and 3D-printing of new auxetic metamaterials considering sensitivity analysis un.pdf
       \endverb
     \endentry
     \entry{SketchingPolygons2021}{misc}{}{}
