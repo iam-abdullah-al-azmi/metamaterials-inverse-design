@@ -138,6 +138,26 @@
       \verb C:\Users\abdul\Zotero\storage\9CPTKS8W\Choudhry et al. - 2023 - Energy Absorption Characteristics of Fused Deposition Modeling 3D Printed Auxetic Re-entrant Structu.pdf
       \endverb
     \endentry
+    \entry{SoftwareSolutions3D2025}{misc}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Innovators around the world trust SOLIDWORKS®{} CAD and cloud product development solutions to create, collaborate, and deliver extraordinary product experiences.}
+      \field{howpublished}{https://www.solidworks.com/}
+      \field{langid}{english}
+      \field{month}{2}
+      \field{title}{Software {{Solutions}} for {{3D CAD}}, {{Design}} and {{Product Development}} |{} {{SOLIDWORKS}}}
+      \field{urlday}{23}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\abdul\Zotero\storage\WFCW2F3U\www.solidworks.com.html
+      \endverb
+    \endentry
     \entry{shahmoradDesignSimulation3Dprinting2026}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=4ab322b202e10027320a4d82fc280247}{%
@@ -193,6 +213,22 @@
       \endverb
       \verb{file}
       \verb C:\Users\abdul\Zotero\storage\LHMVMJ45\Shahmorad et al. - 2026 - Design, simulation, and 3D-printing of new auxetic metamaterials considering sensitivity analysis un.pdf
+      \endverb
+    \endentry
+    \entry{SketchingPolygons2021}{misc}{}{}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{https://help.solidworks.com/2021/english/solidworks/sldworks/t\_Sketching\_Polygons.htm}
+      \field{title}{Sketching {{Polygons}} - 2021 - {{SOLIDWORKS Design Help}}}
+      \field{urlday}{24}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\abdul\Zotero\storage\W6ZQAESJ\t_Sketching_Polygons.html
       \endverb
     \endentry
   \enddatalist
