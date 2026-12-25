@@ -25,17 +25,25 @@ The orientation or arrangement we consider was the flat tip parallel to the Cart
 
 	\centering
 
-	\subfloat[\centering Arm length]{{\includegraphics[width=5.4cm]{images/unit_cell/arm_length.JPG} }}%
+	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/arm_length.JPG} }}%
 	% \qquad
-	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.4cm]{images/unit_cell/wall_thickness.JPG} }}%
+	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/wall_thickness.JPG} }}%
 	% \qquad
-	\subfloat[\centering Out-of-plane depth]{{\includegraphics[width=5.4cm]{images/unit_cell/out_of_plane_depth.JPG} }}%
+	\subfloat[\centering Out-of-plane depth]{{\includegraphics[width=5.3cm]{images/unit_cell/out_of_plane_depth.JPG} }}%
 
 	\caption{Unit cell dimensions and orientation}%
 	% \label{fig:example}%
 
 \end{figure}
 
-After selecting the proper dimensions and orientation, we then developed or designed the periodic honeycomb structures. The way we designed the final structures was by replicating the unit cell in the Cartesian coordinate negative y-axis. We replicated the unit cell or base structure in that direction up to the number of 12. The reason was similar to what we stated in the previous paragraph: that \autocite{habibCellGeometryEffect2018} in their study replicated the base structure up to this number. In their study, we did not find any scientific justification for that, but we assume that this number of replications helped them to develop a correct-sized final structure that could be fitted in the mechanical testing machines.
+After selecting the proper dimensions and orientation, we then developed or designed the periodic honeycomb structures. The way we designed the final structures was by replicating the unit cell in the Cartesian coordinate negative y-axis. We replicated the unit cell or base structure in that direction up to the number of 12. The distance between the center of one unit structure to the flat tip was 4.44 mm. In another word, the distance between the center of two unit or bse strcutre was approximately 8.89 mm. The reason we choose the replicated procedures was similar to what we stated in the previous paragraph: that \autocite{habibCellGeometryEffect2018} in their study replicated the base structure up to this number. In their study, we did not find any scientific justification for that, but we assume that this number of replications helped them to develop a correct-sized final structure that could be fitted in the mechanical testing machines.
 
-After we developed the final 3D model by replicating the unit cell we found the final length of it. Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
+One critical issue we found when replicating the unit or base structure in the computational design software that if we first draw a hexagon using sketch tool in SolidWorks and then begin replication procedure, we end up with good and proper first row of 12 unit or base strcuture. But, then we can proceed with two choices inclduing single body strcure and multi-body structure during the boss extrude operation.
+
+% Have to add image on single and multi-body structures
+
+Since, the structure will later undergo slicing operation before 3D printing process, that's why we choose the single body structure so that further connection issues from geometrical design does not happen. Moreover, \autocite{habibCellGeometryEffect2018} et all. aslo choose the single body structure though the specific reason was not mentioned there.
+
+Apart from single and multi-body structure issue we faced another issue during the computational design.
+
+After we developed the final 3D model by replicating the unit cell we found the final length of it . Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
