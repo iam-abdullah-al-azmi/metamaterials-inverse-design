@@ -3,10 +3,13 @@
 In this study, we initially chose a base structure or unit cell of a metamaterial named a honeycomb structure. The reason for choosing the honeycomb structure was inspired by nature and by the beautiful engineering of bees to make their hives.
 
 \begin{figure}[ht]
+
 	\centering
-	\includegraphics[width=\textwidth]{images/inspiration/bee_hive.png}
-	\caption{Bee hives. Image adapted from www.unsplash.com}
+	\includegraphics[width=\textwidth]{images/inspiration/bee_hive.png}%
+	\caption{Bee hives. Image adapted from www.unsplash.com}%
+	\label{fig:bee_hives}%
 	% \caption{Bee hives. Image adapted from \hyperlink{www.unsplash.com}{https://unsplash.com/photos/honeycomb-with-golden-liquid-honey-3Cpws7ibtfo?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink}}
+
 \end{figure}
 
 Then, we selected the proper dimensions of the structures. Initially, we chose the length of one of the six arms of the structure to be 4.44 mm. The reason for that choice was that \autocite{habibCellGeometryEffect2018} et al., in their study, used different unit cells of different structures, including a honeycomb structure as well, to observe their energy absorption capability in different geometric configurations. They used impact loading mechanical tests and fabricated the structure using the fused deposition modeling (FDM) method with polylactic acid (PLA) filament. Since we can not just randomly choose a dimension, that's why we started with this dimension.
@@ -19,9 +22,9 @@ Moreover, the wall thickness was chosen to be 0.6 mm, and the out-of-plane depth
 
 After the dimension selection, we then developed the base structure or unit cell. To develop the unit cell, we used the computational design software named SolidWorks \autocite{SoftwareSolutions3D2025}. The version we used was the student version of 2024, which we got free access to for one year by official means. In the computational design software or in SolidWorks, we used the sketching tool named "Polygon" \autocite{SketchingPolygons2021} with six arms or a hexagon. As previously chosen dimensions for arms, wall thickness, and out-of-plane depth, we used them to properly define the unit cell or base structure, in this case the hexagon.
 
-The orientation or arrangement we consider was the flat tip parallel to the Cartesian coordinate y-axis and the sharp tip parallel to the Cartesian coordinate x-axis. The choice of this arrangement was \autocite{habibCellGeometryEffect2018} found in their study that this orientation provides the best energy absorption behavior and is closest to the ideal energy absorber’s behaviour, with a percentage of 80\% ideality. Moreover, they found that this orientation shows relatively high stiffness and a high, nearly constant, smooth and long plateau stress, or in another word arithmetic mean of stresses with some constraints.
+The orientation or arrangement we consider was the flat tip parallel to the Cartesian coordinate y-axis and the sharp tip parallel to the Cartesian coordinate x-axis. The choice of this arrangement was \autocite{habibCellGeometryEffect2018}, found in their study that this orientation provides the best energy absorption behavior and is closest to the ideal energy absorber’s behaviour, with a percentage of 80\% ideality. Moreover, they found that this orientation shows relatively high stiffness and a high, nearly constant, smooth and long plateau stress, or in another word arithmetic mean of stresses with some constraints.
 
-\begin{figure}
+\begin{figure}[ht]
 
 	\centering
 
@@ -31,19 +34,31 @@ The orientation or arrangement we consider was the flat tip parallel to the Cart
 	% \qquad
 	\subfloat[\centering Out-of-plane depth]{{\includegraphics[width=5.3cm]{images/unit_cell/out_of_plane_depth.JPG} }}%
 
-	\caption{Unit cell dimensions and orientation}%
-	% \label{fig:example}%
+	\caption{Unit cell or base structure's dimensions and orientation}%
+	\label{fig:unit_cell_or_base_structure's_dimension_and_orientation}%
 
 \end{figure}
 
-After selecting the proper dimensions and orientation, we then developed or designed the periodic honeycomb structures. The way we designed the final structures was by replicating the unit cell in the Cartesian coordinate negative y-axis. We replicated the unit cell or base structure in that direction up to the number of 12. The distance between the center of one unit structure to the flat tip was 4.44 mm. In another word, the distance between the center of two unit or bse strcutre was approximately 8.89 mm. The reason we choose the replicated procedures was similar to what we stated in the previous paragraph: that \autocite{habibCellGeometryEffect2018} in their study replicated the base structure up to this number. In their study, we did not find any scientific justification for that, but we assume that this number of replications helped them to develop a correct-sized final structure that could be fitted in the mechanical testing machines.
+After selecting the proper dimensions and orientation, we then developed or designed the periodic honeycomb structures. The way we designed the final structures was by replicating the unit cell in the Cartesian coordinate negative y-axis. We replicated the unit cell or base structure in that direction up to the number of 12. The distance between the center of one unit structure and the flat tip was 4.44 mm. In other words, the distance between the center of two unit or base structures was approximately 8.89 mm. The reason we chose the replicated procedures was similar to what we stated in the previous paragraph: that \autocite{habibCellGeometryEffect2018} in their study replicated the base structure up to this number. In their study, we did not find any scientific justification for that, but we assume that this number of replications helped them to develop a correct-sized final structure that could be fitted in the mechanical testing machines.
 
-One critical issue we found when replicating the unit or base structure in the computational design software that if we first draw a hexagon using sketch tool in SolidWorks and then begin replication procedure, we end up with good and proper first row of 12 unit or base strcuture. But, then we can proceed with two choices inclduing single body strcure and multi-body structure during the boss extrude operation.
+One critical issue we found when replicating the unit or base structure in the computational design software is that if we first draw a hexagon using the sketch tool in SolidWorks and then begin the replication procedure, we end up with a good and proper first column of 12 unit or base structures. But then we can proceed with two choices inclduing single body strcure and a multi-body structure, during the boss extrude operation.
 
 % Have to add image on single and multi-body structures
 
-Since, the structure will later undergo slicing operation before 3D printing process, that's why we choose the single body structure so that further connection issues from geometrical design does not happen. Moreover, \autocite{habibCellGeometryEffect2018} et all. aslo choose the single body structure though the specific reason was not mentioned there.
+Since the structure will later undergo a slicing operation before the 3D printing process, that's why we choose the single body structure so that further connection issues from geometrical design do not happen. Moreover, \autocite{habibCellGeometryEffect2018} et all. also chose the single-body structure, though the specific reason was not mentioned there.
 
-Apart from single and multi-body structure issue we faced another issue during the computational design.
+Apart from the single- and multi-body structure issue, we faced another issue during the computational design. We call it the issue of computational design optimization.
 
-After we developed the final 3D model by replicating the unit cell we found the final length of it . Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
+% Have to add image in side-by-side of linear and cross procedure design
+
+So, the issue was whether we first draw the unit or base structure, or in this regard, a hexagon, and by applying the center distance between two of 8.89 mm, begin replication, and we end up with a single column where the last tip of a unit structure and the first tip of a unit structure overlap. To solve this problem, we then manually converted the two overlapping arms of one of the six arms of each into construction geometry, which SolidWorks design software ignores during the boss extrude operation.
+
+Now, this method is not efficient, especially for designing in SolidWorks computational design software. The reason is that in the second column we have to place that obviously besides the first row, and the position of the second column's first base structure is that the top flat tip of that unit or base structure aligns with the center longitudinal line of the first column first unit or base structure. Moreover, instead of a replicate number of 12, in this column, we have replicated the base structure up to the number of 11.
+
+The method mentioned in the previous paragraph is quite efficient, but we can further optimize to save time during computational design. The way it can be achieved is that if we transform the annotated geometry to construction geometry and, after that, if we perform the replication procedure, then we can design the final structure with less time and effort, resulting in an efficient computational design procedure.
+
+% Have to add one annotated image of the potential construction geometry
+
+% Have to add the computational design of final structure
+
+After we developed the final 3D model by replicating the unit cell, we found the final length of it. Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
