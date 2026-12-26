@@ -28,11 +28,11 @@ The orientation or arrangement we consider was the flat tip parallel to the Cart
 
 	\centering
 
-	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/arm_length.JPG} }}%
+	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/dimensions/arm_length.JPG} }}%
 	% \qquad
-	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/wall_thickness.JPG} }}%
+	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/dimensions/wall_thickness.JPG} }}%
 	% \qquad
-	\subfloat[\centering Out-of-plane depth]{{\includegraphics[width=5.3cm]{images/unit_cell/out_of_plane_depth.JPG} }}%
+	\subfloat[\centering Out-of-plane depth]{{\includegraphics[width=5.3cm]{images/unit_cell/dimensions/out_of_plane_depth.JPG} }}%
 
 	\caption{Unit cell or base structure's dimensions and orientation}%
 	\label{fig:unit_cell_or_base_structure's_dimension_and_orientation}%
@@ -43,13 +43,51 @@ After selecting the proper dimensions and orientation, we then developed or desi
 
 One critical issue we found when replicating the unit or base structure in the computational design software is that if we first draw a hexagon using the sketch tool in SolidWorks and then begin the replication procedure, we end up with a good and proper first column of 12 unit or base structures. But then we can proceed with two choices inclduing single body strcure and a multi-body structure, during the boss extrude operation.
 
-% Have to add image on single and multi-body structures
+\begin{figure}[ht]
+
+	\centering
+
+	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/single_and_double_body/single_body_sketch.JPG} }}%
+	% \qquad
+	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/single_and_double_body/extrude_boss_of_single_body.JPG} }}%
+	% \qquad
+
+	\caption{Single body structure}%
+	\label{fig:single_body_structure}%
+
+\end{figure}
+
+\begin{figure}[ht]
+
+	\centering
+
+	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/single_and_double_body/double_bodies_sketch.JPG} }}%
+	% \qquad
+	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/single_and_double_body/extrude_boss_of_double_bodies.JPG} }}%
+	% \qquad
+
+	\caption{Double or two body structure}%
+	\label{fig:double_bodies_structure}%
+
+\end{figure}
 
 Since the structure will later undergo a slicing operation before the 3D printing process, that's why we choose the single body structure so that further connection issues from geometrical design do not happen. Moreover, \autocite{habibCellGeometryEffect2018} et all. also chose the single-body structure, though the specific reason was not mentioned there.
 
 Apart from the single- and multi-body structure issue, we faced another issue during the computational design. We call it the issue of computational design optimization.
 
-% Have to add image in side-by-side of linear and cross procedure design
+\begin{figure}[ht]
+
+	\centering
+
+	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/single_and_double_body/single_body_sketch.JPG} }}%
+	% \qquad
+	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/optimal_design/optimal_design_procedure.JPG} }}%
+	% \qquad
+
+	\caption{Double or two body structure}%
+	\label{fig:linear_and_cross_computational_design}%
+
+\end{figure}
 
 So, the issue was whether we first draw the unit or base structure, or in this regard, a hexagon, and by applying the center distance between two of 8.89 mm, begin replication, and we end up with a single column where the last tip of a unit structure and the first tip of a unit structure overlap. To solve this problem, we then manually converted the two overlapping arms of one of the six arms of each into construction geometry, which SolidWorks design software ignores during the boss extrude operation.
 
@@ -59,6 +97,24 @@ The method mentioned in the previous paragraph is quite efficient, but we can fu
 
 % Have to add one annotated image of the potential construction geometry
 
+\begin{figure}[ht]
+
+	\centering
+
+	\subfloat[\centering Arm length]{{\includegraphics[width=5.3cm]{images/unit_cell/optimal_design/optimal_design_procedure.JPG} }}%
+	% \qquad
+	\subfloat[\centering Wall thickness]{{\includegraphics[width=5.3cm]{images/unit_cell/optimal_design/construction_arm_and_intersection.png} }}%
+	% \qquad
+
+	\caption{Double or two body structure}%
+	\label{fig:construction_geometry_with_annotation}%
+
+\end{figure}
+
+
 % Have to add the computational design of final structure
 
-After we developed the final 3D model by replicating the unit cell, we found the final length of it. Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the 3D model.
+After we developed the final 3D model by replicating the unit cell, we found the final length of it. Since this 3D model will undergo different mechanical tests, including compression test, energy absorption tests, that's why we optimized the 3D model by integrating two solid bases at the top and bottom of the final 3D model.
+
+The dimensions of the solid bases were -- mm, -- mm, -- mm, in the Cartesian coordinate x, y, and z axes, respectively. The middle horizontal line of the bases was aligned with the middle horizontal line of the final 3D model so that during different mechanical testing, the different forces could be equally distributed.
+
