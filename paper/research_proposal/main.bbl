@@ -65,17 +65,25 @@
       \field{journaltitle}{Materials \& Design}
       \field{langid}{english}
       \field{month}{10}
+      \field{shortjournal}{Mater. Des.}
       \field{title}{Large Deformations of Soft Metamaterials Fabricated by {{3D}} Printing}
       \field{urlday}{1}
       \field{urlmonth}{12}
       \field{urlyear}{2026}
       \field{volume}{131}
       \field{year}{2017}
+      \field{dateera}{ce}
       \field{urldateera}{ce}
       \field{pages}{81\bibrangedash 91}
       \range{pages}{11}
       \verb{doi}
       \verb 10.1016/j.matdes.2017.06.002
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0264127517305853
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0264127517305853
       \endverb
     \endentry
     \entry{habibCellGeometryEffect2018}{article}{}{}
@@ -123,18 +131,26 @@
       \field{journaltitle}{The International Journal of Advanced Manufacturing Technology}
       \field{langid}{english}
       \field{month}{2}
-      \field{number}{5-8}
+      \field{number}{5--8}
+      \field{shortjournal}{Int. J. Adv. Manuf. Technol.}
       \field{title}{Cell Geometry Effect on In-Plane Energy Absorption of Periodic Honeycomb Structures}
       \field{urlday}{12}
       \field{urlmonth}{12}
       \field{urlyear}{2026}
       \field{volume}{94}
       \field{year}{2018}
+      \field{dateera}{ce}
       \field{urldateera}{ce}
       \field{pages}{2369\bibrangedash 2380}
       \range{pages}{12}
       \verb{doi}
       \verb 10.1007/s00170-017-1037-z
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1007/s00170-017-1037-z
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1007/s00170-017-1037-z
       \endverb
     \endentry
     \entry{choudhryEnergyAbsorptionCharacteristics2023a}{article}{}{}
@@ -177,6 +193,7 @@
       \field{langid}{english}
       \field{month}{10}
       \field{number}{20}
+      \field{shortjournal}{J. Mater. Eng. Perform.}
       \field{shorttitle}{Energy {{Absorption Characteristics}} of {{Fused Deposition Modeling 3D Printed Auxetic Re}}-Entrant {{Structures}}}
       \field{title}{Energy {{Absorption Characteristics}} of {{Fused Deposition Modeling 3D Printed Auxetic Re}}-Entrant {{Structures}}: {{A Review}}}
       \field{urlday}{1}
@@ -184,31 +201,90 @@
       \field{urlyear}{2026}
       \field{volume}{32}
       \field{year}{2023}
+      \field{dateera}{ce}
       \field{urldateera}{ce}
       \field{pages}{8981\bibrangedash 8999}
       \range{pages}{19}
       \verb{doi}
       \verb 10.1007/s11665-023-08243-3
       \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/s11665-023-08243-3
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/s11665-023-08243-3
+      \endverb
     \endentry
-    \entry{SoftwareSolutions3D2025}{misc}{}{}
+    \entry{liAdvancesAnalysisHoneycomb2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=74c0966113028b3682b2439cdbad1a78}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Shenghua},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c4f0c9678fb69ebf79ff4210b385eee5}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Rui},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4638fdd3d0d5b6f33900a1d1b63a3380}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Shiyong},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d92fb0f657786f772460eacedf61428}{%
+           family={Niu},
+           familyi={N\bibinitperiod},
+           given={Bin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d8d272b74a87353a5feb443caede3045}
+      \strng{fullhash}{0f97aaee9b6cc82f1c82d9dc07a9aecf}
+      \strng{fullhashraw}{0f97aaee9b6cc82f1c82d9dc07a9aecf}
+      \strng{bibnamehash}{d8d272b74a87353a5feb443caede3045}
+      \strng{authorbibnamehash}{d8d272b74a87353a5feb443caede3045}
+      \strng{authornamehash}{d8d272b74a87353a5feb443caede3045}
+      \strng{authorfullhash}{0f97aaee9b6cc82f1c82d9dc07a9aecf}
+      \strng{authorfullhashraw}{0f97aaee9b6cc82f1c82d9dc07a9aecf}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Innovators around the world trust SOLIDWORKS®{} CAD and cloud product development solutions to create, collaborate, and deliver extraordinary product experiences.}
-      \field{howpublished}{https://www.solidworks.com/}
-      \field{langid}{english}
-      \field{month}{2}
-      \field{title}{Software {{Solutions}} for {{3D CAD}}, {{Design}} and {{Product Development}} |{} {{SOLIDWORKS}}}
-      \field{urlday}{23}
-      \field{urlmonth}{12}
-      \field{urlyear}{2026}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Honeycomb structures are widely used in engineering due to their excellent mechanical properties and lightweight design. However, their discrete heterogeneity creates significant challenges in mechanical analysis and design. Over recent decades, substantial advancements have been made in predicting honeycomb performance. This review systematically explores these developments, emphasizing the theoretical analysis of their linear, nonlinear, and non-uniform properties. It provides a detailed review of analytical models, numerical simulation methods, and experimental validations, emphasizing the critical importance of comprehensive and high-quality datasets in enhancing the understanding and prediction of honeycomb behavior under varied conditions. Despite these advancements, challenges persist. Current models often lack generality, require extensive high-quality datasets, and face high computational costs in complex engineering applications. Accurate modeling of material heterogeneity and integrating multi-scale effects remain unresolved, limiting the broader application of honeycomb structures. Looking forward, integration of machine learning with artificial intelligence is anticipated to enhance model accuracy and computational efficiency. Developing universal datasets for diverse honeycomb materials and adopting hybrid simulation-experiment approaches will help address complex engineering challenges. This review emphasizes the need for adaptable models, data-driven techniques, and efficient computational frameworks. It provides a comprehensive overview of recent progress, persistent challenges, and emerging trends, offering valuable insights to guide future research and engineering applications.}
+      \field{day}{1}
+      \field{issn}{1359-8368}
+      \field{journaltitle}{Composites Part B: Engineering}
+      \field{month}{5}
+      \field{shortjournal}{Compos. Part B Eng.}
+      \field{shorttitle}{Advances in the Analysis of Honeycomb Structures}
+      \field{title}{Advances in the Analysis of Honeycomb Structures: {{A}} Comprehensive Review}
+      \field{urlday}{1}
+      \field{urlmonth}{1}
+      \field{urlyear}{2027}
+      \field{volume}{296}
       \field{year}{2025}
+      \field{dateera}{ce}
       \field{urldateera}{ce}
+      \field{pages}{112208}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.compositesb.2025.112208
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S1359836825000988
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S1359836825000988
+      \endverb
+      \keyw{Honeycomb,Mechanical properties,Non-uniform,Nonlinear,Performance prediction}
     \endentry
-    \entry{SketchingPolygons2021}{misc}{}{}
+    \entry{SketchingPolygons2021}{online}{}{}
       \field{sortinit}{9}
       \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{extradatescope}{labelyear}
@@ -220,6 +296,36 @@
       \field{urlmonth}{12}
       \field{urlyear}{2026}
       \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\abdul\Zotero\storage\W6ZQAESJ\t_Sketching_Polygons.html
+      \endverb
+      \verb{urlraw}
+      \verb https://help.solidworks.com/2021/english/solidworks/sldworks/t_Sketching_Polygons.htm
+      \endverb
+      \verb{url}
+      \verb https://help.solidworks.com/2021/english/solidworks/sldworks/t_Sketching_Polygons.htm
+      \endverb
+    \endentry
+    \entry{SoftwareSolutions3D2025}{online}{}{}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Innovators around the world trust SOLIDWORKS® CAD and cloud product development solutions to create, collaborate, and deliver extraordinary product experiences.}
+      \field{langid}{english}
+      \field{title}{Software {{Solutions}} for {{3D CAD}}, {{Design}} and {{Product Development}} | {{SOLIDWORKS}}}
+      \field{urlday}{23}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.solidworks.com/
+      \endverb
+      \verb{url}
+      \verb https://www.solidworks.com/
+      \endverb
+      \warn{\item online entry 'SoftwareSolutions3D2025' (reference/reference.bib): Invalid format '2025-02-05T16:04:48-0500' of date field 'date' - ignoring}
     \endentry
   \enddatalist
 \endrefsection
